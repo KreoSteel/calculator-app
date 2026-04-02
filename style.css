@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Space+Grotesk:wght@300..700&display=swap');
+
+
+:root {
+  --bg: #1b1d23;
+  --body: #18191f;
+  --surface: #111217;
+  --surface-2: #2a2c33;
+  --text: #f4f4f5;
+  --text-soft: #8d919a;
+  --accent: #f2a146;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0; 
+  padding: 0; 
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1em;
+  background: var(--body);
+  box-shadow: inset #4a4d571a 4px 4px 6px, #06070c 4px 4px 6px;
+  padding: 2em 2em;
+  gap: 1em;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px 10px;
+}
+
+#equals-btn {
+  grid-column: span 2;
+  color: var(--accent);
+  background: #232024;
+  box-shadow: inset #f2a2460c 5px 5px 10px, #07080d67 3px 3px 10px;
+}
+
+#equals-btn:hover {
+  color: #ffffffc7;
+  background: #4d33162f
+}
+
+
+#display {
+  padding: 0.6rem 0.7rem;
+  font-weight: 700;
+  font-size: x-large;
+  border-radius: 0.7em;
+  background: #121319;
+  box-shadow: inset #06070c 4px 4px 6px, #4a4d571a 4px 4px 6px;
+  height: 80px;
+  text-align: end;
+  output {
+    color: rgb(189, 184, 184);
+  }
+}
+
+
+button {
+  padding: 0.8em;
+  font-size: x-large;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--surface-2);
+  border: none;
+  box-shadow: inset #4d505962 3px 3px 4px, #07080d80 2px 2px 5px;
+  border-radius: 1em;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+button:hover {
+  color: #ffffffc7;
+  background: rgba(55, 58, 66, 0.842);
+  box-shadow: #07080d80 3px 3px 3px, inset #4d5059d8 3px 3px 5px;
+}

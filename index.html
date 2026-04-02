@@ -1,11 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculator</title>
-</head>
-<body>
-    <h1>Calculator</h1>
-</body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- <h1>Calculator</h1> -->
+    <main id="container">
+      <div id="display">
+        <p id="numbers-display"></p>
+        <output id="result">0</output>
+      </div>
+      <div id="buttons">
+        <button id="all-clear-btn">AC</button>
+        <button>C</button>
+        <button>%</button>
+        <button>&divide;</button>
+        <button id="numbers" data-number="7">7</button>
+        <button id="numbers" data-number="8">8</button>
+        <button id="numbers" data-number="9">9</button>
+        <button>&plus;</button>
+        <button id="numbers" data-number="4">4</button>
+        <button id="numbers" data-number="5">5</button>
+        <button id="numbers" data-number="6">6</button>
+        <button>&minus;</button>
+        <button id="numbers" data-number="1">1</button>
+        <button id="numbers" data-number="2">2</button>
+        <button id="numbers" data-number="3">3</button>
+        <button>&times;</button>
+        <button id="numbers" data-number="0">0</button>
+        <button>.</button>
+        <button id="equals-btn">&equals;</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
 </html>
